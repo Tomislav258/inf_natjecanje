@@ -1276,6 +1276,17 @@
     "sourceUrl": ""
   },
   {
+    "id": "2026-skolsko-ss-standard",
+    "year": 2026,
+    "level": "skolsko",
+    "grade": "ss",
+    "edition": "standard",
+    "category": "Osnove informatike",
+    "pdf": "pdf/2026_skolsko_ss.pdf",
+    "available": true,
+    "sourceUrl": ""
+  },
+  {
     "id": "2026-zupanijsko-5-standard",
     "year": 2026,
     "level": "zupanijsko",

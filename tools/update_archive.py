@@ -14,7 +14,7 @@ for file in sorted((root / 'pdf').rglob('*.pdf')):
         continue
     year, level, grade, variant = match.groups()
     year = int(year)
-    if year < 2019 or year > 2026 or (variant and (year != 2026 or level != 'skolsko')) or (year == 2026 and level == 'skolsko' and not variant):
+    if year < 2019 or year > 2026 or (variant and (year != 2026 or level != 'skolsko')) or (year == 2026 and level == 'skolsko' and grade != 'ss' and not variant) or (year == 2026 and level == 'skolsko' and grade == 'ss' and variant == 'ponovljeno'):
         invalid.append(str(file.relative_to(root)))
         continue
     entries.append({'id':f'{year}-{level}-{grade}-{variant or "standard"}', 'year':year, 'level':level, 'grade':grade.lower(), 'edition':variant or 'standard', 'category':'Osnove informatike', 'pdf':file.relative_to(root).as_posix(), 'available':True, 'sourceUrl':''})
