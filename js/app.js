@@ -32,23 +32,23 @@ function homeView() {
     </section>
 
     <div class="grid">
-      <article class="card">
+      <a class="card" href="#archive">
         <h2>📚 Arhiva</h2>
         <p>Pronađi zadatke s prethodnih natjecanja po godini, razredu i razini.</p>
-        <a href="#archive">Otvori arhivu →</a>
-      </article>
+        <span class="card-action">Otvori arhivu →</span>
+      </a>
 
-      <article class="card">
+      <a class="card" href="#quiz">
         <h2>🧠 Kvizovi</h2>
         <p>Uvježbaj natjecateljske zadatke uz točne odgovore i objašnjenja.</p>
-        <a href="#quiz">Pokreni kviz →</a>
-      </article>
+        <span class="card-action">Pokreni kviz →</span>
+      </a>
 
-      <article class="card">
+      <a class="card" href="#competition">
         <h2>🏆 Testovi</h2>
         <p>Provjeri spremnost za natjecanje: riješi test pa pregledaj bodove i rješenja.</p>
-        <a href="#competition">Pokreni test →</a>
-      </article>
+        <span class="card-action">Pokreni test →</span>
+      </a>
     </div>
   `;
 }

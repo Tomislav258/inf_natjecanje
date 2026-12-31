@@ -31,6 +31,6 @@ Pitanja su u `data/questions.json`. Primjeri su autorski, ne službeni. Kviz pri
 ## Provjera nakon promjena
 
 1. Arhiva: otvori 2025, provjeri školsku/županijsku/državnu i 5-8 + SŠ; preuzmi jedan stvarno dodani PDF.
-2. Školsko 2026: promijeni 1. ispit / Ponovljeno i provjeri ispravan dokument.
+2. Školsko 2026: provjeri da je početno odabrano Ponovljeno, zatim prebaci na 1. ispit i provjeri ispravan dokument.
 3. Kviz: nakon pitanja mora se prikazati odgovor.
 4. Test: odgovor se ne smije prikazati prije završetka.

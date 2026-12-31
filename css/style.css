@@ -69,6 +69,18 @@ body.dark .hero { background: linear-gradient(115deg, #293d58, #315d8e); }
   padding: 24px;
   box-shadow: 0 7px 22px #111b3b0b;
 }
+a.card {
+  display: block;
+  color: var(--ink);
+}
+a.card:hover {
+  border-color: var(--accent);
+}
+.card-action {
+  display: inline-block;
+  margin-top: 14px;
+  color: var(--accent);
+}
 body.dark .card, body.dark .panel { box-shadow: none; }
 .card h2 { margin-top: 0; }
 h1, h2 { line-height: 1.2; }

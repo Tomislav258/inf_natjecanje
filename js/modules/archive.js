@@ -43,8 +43,8 @@ function renderLevel(year, level, title) {
         ${hasEditionSwitch ? `
           <div class="edition-switch" role="group"
                aria-label="Ispit za školsku razinu 2026">
-            <button type="button" class="active" data-edition="prvi">1. ispit</button>
-            <button type="button" data-edition="ponovljeno">Ponovljeno</button>
+            <button type="button" data-edition="prvi">1. ispit</button>
+            <button type="button" class="active" data-edition="ponovljeno">Ponovljeno</button>
           </div>
         ` : ''}
       </div>
@@ -97,7 +97,7 @@ export function archiveView(items) {
 
 export function setupArchive(items) {
   const root = document.querySelector('.archive');
-  let edition = 'prvi';
+  let edition = 'ponovljeno';
 
   const indexed = new Map(
     items.map(item => [
