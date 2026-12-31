@@ -1,0 +1,5 @@
+[
+ {"id":"demo-1","source":"original","grade":"5","topic":"Osnove računala","question":"Koliko bitova ima jedan bajt?","options":["4","8","16","32"],"correct":1,"explanation":"Jedan bajt sastoji se od osam bitova."},
+ {"id":"demo-2","source":"original","grade":"5","topic":"Mreže","question":"Što znači kratica LAN?","options":["Local Area Network","Large Access Node","Linked Area Number"],"correct":0,"explanation":"LAN je lokalna računalna mreža."},
+ {"id":"demo-3","source":"original","grade":"6","topic":"Algoritmi","question":"Koja se struktura koristi za ponavljanje naredbi?","options":["Petlja","Komentar","Varijabla"],"correct":0,"explanation":"Petlja omogućuje ponavljanje naredbi."}
+]
