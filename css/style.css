@@ -238,3 +238,124 @@ body.dark .edition-switch button.active { background: #366db8; color: white; }
   nav { order: 3; width: 100%; }
   .hero { padding: 30px 22px; }
 }
+
+/* InfLiga: testovi iz arhive natjecanja */
+.test-2019 .panel { margin-top: 22px; }
+.test-2019 h3 { line-height: 1.45; }
+.test-choices {
+  display: grid;
+  gap: 10px;
+  padding: 16px 0;
+  border: 0;
+  min-width: 0;
+}
+.test-choices legend { font-weight: 650; padding-bottom: 8px; }
+.test-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 14px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.test-choice:hover, .test-choice:has(input:checked) {
+  border-color: var(--accent);
+  background: rgba(90, 145, 220, .12);
+}
+.test-choice input { margin-top: 4px; flex-shrink: 0; accent-color: #74aaff; }
+.test-navigation { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+.test-result {
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-left: 4px solid #bd7958;
+  border-radius: 10px;
+  margin: 18px 0;
+  overflow-wrap: anywhere;
+}
+.test-result.correct { border-left-color: #53b78a; }
+.test-result h3 { margin-top: 0; }
+
+/* Slike natjecateljskih zadataka */
+.test-question-images { display: grid; gap: 16px; margin: 18px 0; }
+.test-question-images img { display: block; max-width: 100%; width: auto; height: auto; border-radius: 8px; background: white; padding: 8px; }
+.test-choice img { max-width: 100%; max-height: 220px; object-fit: contain; }
+
+/* Testovi: slike u pitanjima i slikovni ponuđeni odgovori */
+.test-question-text { white-space: pre-line; line-height: 1.7; }
+.test-question-images { display: grid; gap: 16px; margin: 20px 0; }
+.test-question-images img { display: block; max-width: 100%; width: auto; height: auto; padding: 8px; border-radius: 8px; background: white; }
+.test-option-content { display: grid; gap: 8px; min-width: 0; }
+.test-option-content img { display: block; max-width: 100%; max-height: 230px; object-fit: contain; border-radius: 6px; background: white; }
+.test-number-label { display: grid; gap: 8px; margin-top: 18px; font-weight: 600; }
+.test-number-label input { max-width: 170px; padding: 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: inherit; }
+.image-error { display: block; color: #ffbf80; border: 1px dashed #d49a67; padding: 12px; border-radius: 8px; overflow-wrap: anywhere; }
+
+/* Rezultati: pregledni kartični prikaz s istim slikama kao u testu */
+.test-summary {
+  margin: 24px 0;
+  padding: 22px;
+  border: 1px solid #4b84ce;
+  border-radius: 14px;
+  background: rgba(61, 123, 203, .12);
+}
+.test-summary h2 { margin: 0 0 8px; }
+.test-summary p { margin: 0; color: var(--muted); }
+.test-result-card {
+  margin: 20px 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+.test-result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.test-result-header h3 { margin: 0; }
+.test-score-badge {
+  display: inline-block;
+  border-radius: 999px;
+  background: rgba(92, 154, 235, .18);
+  color: var(--ink);
+  padding: 8px 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.test-review-options { display: grid; gap: 10px; }
+.test-review-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 13px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.test-review-option.is-correct { border-color: #43a77c; background: rgba(67, 167, 124, .13); }
+.test-review-option.is-wrong { border-color: #cf756d; background: rgba(207, 117, 109, .13); }
+.test-review-option.is-chosen:not(.is-correct):not(.is-wrong) { border-color: #78aef0; }
+.test-review-status { font-size: .9rem; font-weight: 700; }
+.test-review-option.is-correct .test-review-status { color: #73d9a8; }
+.test-review-option.is-wrong .test-review-status { color: #f2a7a0; }
+.test-number-review, .test-explanation {
+  margin-top: 16px;
+  padding: 15px;
+  border-radius: 10px;
+  background: rgba(102, 136, 184, .13);
+  line-height: 1.6;
+}
+.test-explanation p { margin-bottom: 0; }
+
+/* Izvorni simboli i pregledne višeredne upute */
+.test-question-text { white-space: pre-wrap; line-height: 1.75; overflow-wrap: anywhere; }
+.test-symbol { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; margin: 12px 0; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: #252525; }
+.test-symbol img { display: block; width: auto; max-width: 90px; max-height: 95px; }
+.test-symbol figcaption { font-size: .85rem; text-align: center; }

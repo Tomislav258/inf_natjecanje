@@ -1,0 +1,505 @@
+[
+  {
+    "id": "2019-skolsko-5-01",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 1,
+    "title": "Mape i prečaci",
+    "topic": "Datoteke i mape",
+    "question": "Marta je dobila novo računalo koje koristi kao pomoć pri učenju. Već je napravila nekoliko mapa i pohranila više datoteka. Kako bi brže pristupila programima i datotekama koje često koristi, na radnu je površinu postavila prečace do njih. Pogledaj sliku Martine radne površine te prepoznaj ikone mapa i prečaca. Ikone koje ne predstavljaju ni mapu ni prečac nemoj označiti. Koja tvrdnja ispravno opisuje njihovo razlikovanje?",
+    "options": [
+      {
+        "text": "Svaka ikona s malom strelicom predstavlja mapu."
+      },
+      {
+        "text": "Svaka ikona žute boje predstavlja prečac."
+      },
+      {
+        "text": "Prečaci i mape uvijek imaju identične ikone."
+      },
+      {
+        "text": "Mapa se prepoznaje po ikoni mape, a prečac obično ima malu strelicu u kutu."
+      }
+    ],
+    "explanation": "Mape su prikazane ikonom mape, dok prečaci imaju malu strelicu u donjem lijevom kutu.",
+    "adaptation": "Izvorno označavanje više ikona pretvoreno je u jedno pitanje s četiri tvrdnje; originalna slika je sačuvana.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 2,
+    "type": "single",
+    "correctAnswers": [
+      3
+    ],
+    "questionImages": [
+      "2019/skolsko/5/2019_skolsko_5_01_radna_povrsina.png"
+    ],
+    "imageAlt": [
+      "Martina radna površina s ikonama mapa, datoteka i prečaca."
+    ],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 2
+    },
+    "sourcePoints": 2
+  },
+  {
+    "id": "2019-skolsko-5-02",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 2,
+    "title": "Područje obavijesti",
+    "topic": "Operacijski sustav i mreže",
+    "question": "Ivan, Tina i Srećko dobili su zadatak postaviti dokumente koji se nalaze na njihovim prijenosnim računalima u zajedničku razrednu mapu koja se nalazi na servisu OneDrive.\n\nSamo Srećko zna kako se to radi. Da bi ipak svi uspješno riješili zadatak, okupili su se sa svojim prijenosnim računalima u školi.\n\nSrećko je jučer dugo radio za računalom i prigušio je svjetlinu zaslona kako bi smanjio umor očiju zbog izloženosti jakom svjetlu. Zbog toga Ivan i Tina teško prate što se događa na zaslonu Srećkova računala.\n\nOznači ikonu kojom Srećko može promijeniti svjetlinu zaslona.\n\nTina je pokušala napraviti sve što je Srećko pokazao, no ne može učitati stranicu u svom internetskom pregledniku. Srećko je odmah uočio u čemu je problem.\n\nOznači ikonu po kojoj je Srećko odmah shvatio da Tinino računalo nije spojeno na bežičnu mrežu.\n\nU ovoj verziji odaberi par opisa koji odgovara tim dvjema ikonama na slici.",
+    "options": [
+      {
+        "text": "Postavku svjetline i oznaku „Nije povezano” za mrežu."
+      },
+      {
+        "text": "Postavku glasnoće i ikonu pisača."
+      },
+      {
+        "text": "Ikonu koša za smeće i postavku jezika."
+      },
+      {
+        "text": "Ikonu sata i ikonu baterije kao dokaz povezane mreže."
+      }
+    ],
+    "explanation": "U brzom izborniku svjetlina mijenja osvjetljenje zaslona, a oznaka „Nije povezano” upozorava da bežična mreža nije spojena.",
+    "adaptation": "Tekst i slika izvornog zadatka; označavanje dviju ikona prilagođeno je odabiru jednog para.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 3,
+    "type": "single",
+    "correctAnswers": [
+      0
+    ],
+    "questionImages": [
+      "2019/skolsko/5/2019_skolsko_5_02_obavijesti.png"
+    ],
+    "imageAlt": [
+      "Izvorni izbornik s mrežnim statusom, ikonom svjetline i ikonama povezivanja."
+    ],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 3
+    },
+    "sourcePoints": 3
+  },
+  {
+    "id": "2019-skolsko-5-03",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 3,
+    "title": "AAI",
+    "topic": "Digitalni identitet",
+    "question": "Koji je opći oblik korisničke oznake učenika u sustavu AAI@EduHr?",
+    "options": [
+      {
+        "text": "ime@skola.com"
+      },
+      {
+        "text": "ime.prezime@skole.hr"
+      },
+      {
+        "text": "ime.prezime@gmail.com"
+      },
+      {
+        "text": "prezime.ime@azoo.hr"
+      }
+    ],
+    "explanation": "U izvornom rješenju naveden je oblik ime.prezime@skole.hr. Kod jednakih imena i prezimena mogu se dodati brojevi.",
+    "adaptation": "Izvorni zadatak 3., s ponuđenim odgovorima.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 1,
+    "type": "single",
+    "correctAnswers": [
+      1
+    ],
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 1
+    },
+    "sourcePoints": 1
+  },
+  {
+    "id": "2019-skolsko-5-04",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 4,
+    "title": "Algoritam",
+    "topic": "Algoritmi",
+    "question": "Marin je pripremio zagonetni crtež za svoje prijatelje. Napisao je upute za crtanje gdje strjelica znači pomak za jedno polje u prikazanom smjeru, a znak prikazan ispod znači da to polje treba obojati.\n\nPočetna pozicija označena je znakom X na mreži.\n\nMožeš li odgonetnuti koju će sliku dobiti Marinovi prijatelji ako pažljivo prate dane upute?\n\nU kojem će koraku biti obojano polje koje je označeno srcem?",
+    "options": [
+      {
+        "text": "Slika A",
+        "image": "2019/skolsko/5/2019_skolsko_5_04_odgovor_A.png"
+      },
+      {
+        "text": "Slika B",
+        "image": "2019/skolsko/5/2019_skolsko_5_04_odgovor_B.png"
+      },
+      {
+        "text": "Slika C",
+        "image": "2019/skolsko/5/2019_skolsko_5_04_odgovor_C.png"
+      },
+      {
+        "text": "Slika D",
+        "image": "2019/skolsko/5/2019_skolsko_5_04_odgovor_D.png"
+      },
+      {
+        "text": "Slika E",
+        "image": "2019/skolsko/5/2019_skolsko_5_04_odgovor_E.png"
+      }
+    ],
+    "explanation": "Praćenjem uputa nastaje slika C. Polje sa srcem boji se u 24. koraku. Strelice pomiču položaj, a simbol bojanja označava trenutačno polje.",
+    "adaptation": "Izvorne slike A–E i izvorno dodatno pitanje o 24. koraku. Za točan zadatak potrebno je odgovoriti na oba dijela.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 4,
+    "type": "single",
+    "correctAnswers": [
+      2
+    ],
+    "questionImages": [
+      "2019/skolsko/5/2019_skolsko_5_04_upute.png"
+    ],
+    "imageAlt": [
+      "Izvorne naredbe crtanja i početna mreža sa srcem."
+    ],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "numberPrompt": "U kojem će koraku biti obojano polje označeno srcem?",
+    "correctNumber": "24",
+    "scoring": {
+      "mode": "composite",
+      "choicePoints": 2,
+      "numberPoints": 2,
+      "points": 4,
+      "sourcePoints": 4,
+      "allocationNote": "Podjela 2 + 2 boda prilagodba je InfLige; PDF navodi 4 boda ukupno, bez podjele."
+    },
+    "symbolImage": "2019/skolsko/5/2019_skolsko_5_04_simbol_bojanja.png",
+    "symbolCaption": "Znak za bojanje polja (iz izvornog PDF-a)",
+    "sourcePoints": 4
+  },
+  {
+    "id": "2019-skolsko-5-05",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 5,
+    "title": "Sigurne lozinke",
+    "topic": "Sigurnost na internetu",
+    "question": "Ana i Marko žele promijeniti lozinku za račun e-pošte. Svatko je smislio četiri lozinke. Sigurna lozinka treba zadovoljavati najmanje četiri od ovih kriterija: najmanje 8 znakova; simboli (%, &, #, !); rečenica ili kombinacija riječi umjesto jedne riječi; riječi stranih jezika; slova i brojke; bez privatnih podataka; velika i mala slova; početna slova riječi u rečenici. Ana je smislila: Ana2007, anatomic1, Sunce1234!, Sladoled. Marko je smislio: M1a2r3k4o5, Marko je najbolji nogometaš, ChocolateMuffin5, Vatrenih11. Koji par zadovoljava uvjete zadatka?",
+    "options": [
+      {
+        "text": "Ana: Ana2007; Marko: M1a2r3k4o5"
+      },
+      {
+        "text": "Ana: Sladoled; Marko: vatrenih11"
+      },
+      {
+        "text": "Ana: anatomic1; Marko: Marko je najbolji nogometaš"
+      },
+      {
+        "text": "Ana: Sunce1234!; Marko: ChocolateMuffin5"
+      }
+    ],
+    "explanation": "Sunce1234! i ChocolateMuffin5 zadovoljavaju najmanje četiri kriterija navedena u izvornom zadatku. U stvarnosti je preporučljivo koristiti duge, jedinstvene lozinke.",
+    "adaptation": "Par odgovora iz izvornog zadatka 5.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 2,
+    "type": "single",
+    "correctAnswers": [
+      3
+    ],
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 2
+    },
+    "sourcePoints": 2
+  },
+  {
+    "id": "2019-skolsko-5-06",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 6,
+    "title": "Digitalni mediji",
+    "topic": "Digitalna sigurnost",
+    "question": "Danas svakodnevno koristimo različite digitalne medije za učenje, komunikaciju i zabavu. Oni pružaju velike mogućnosti, ali nas izlažu i opasnostima. Izdvoji šest loših strana digitalnog doba. Odaberi sve točne odgovore.",
+    "options": [
+      {
+        "text": "Projekti u školi mogu biti zanimljiviji uz tehnologiju."
+      },
+      {
+        "text": "Negativne informacije o nekome na internetu šire se velikom brzinom."
+      },
+      {
+        "text": "Možeš stvarati vlastite slikovne, tekstualne, audio i video uratke."
+      },
+      {
+        "text": "Sve što radiš na internetu može postati dostupno drugima i kada to ne želiš."
+      },
+      {
+        "text": "Možeš lako komunicirati s prijateljima i rođacima koji žive daleko."
+      },
+      {
+        "text": "Možeš se zabavljati igrajući mrežne igre."
+      },
+      {
+        "text": "Možeš postati ovisan o digitalnim medijima."
+      },
+      {
+        "text": "Ljudi se mogu skrivati iza lažnih profila."
+      },
+      {
+        "text": "Neprovjereni sadržaji često se objavljuju na internetu."
+      },
+      {
+        "text": "Kupovanje, oglašavanje ili klađenje na internetu mogu nanijeti financijsku štetu."
+      }
+    ],
+    "explanation": "Izvorni zadatak među rizike ubraja ovisnost, lažne profile, širenje štetnih informacija, gubitak privatnosti, neprovjerene sadržaje i financijsku štetu.",
+    "adaptation": "Sačuvano svih deset ponuđenih tvrdnji i šest točnih odgovora iz zadatka 6. Bodovanje InfLige je po zadatku.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 3,
+    "type": "multiple",
+    "correctAnswers": [
+      1,
+      3,
+      6,
+      7,
+      8,
+      9
+    ],
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "multiple",
+      "points": 3,
+      "correctSelection": 0.5,
+      "incorrectSelection": -0.5,
+      "minimum": null
+    },
+    "sourcePoints": 1
+  },
+  {
+    "id": "2019-skolsko-5-07",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 7,
+    "title": "EE-otpad",
+    "topic": "Ekologija i tehnologija",
+    "question": "Tamara brine o zdravlju i zaštiti prirode. Željela bi pokrenuti akciju sakupljanja opasnog otpada u školi i otpremiti ga na posebno odlagalište. Od navedenih proizvoda izdvoji četiri koja spadaju u EE-otpad. Odaberi sve točne odgovore.",
+    "options": [
+      {
+        "text": "Pisač"
+      },
+      {
+        "text": "Plastična boca"
+      },
+      {
+        "text": "Istrošene baterije"
+      },
+      {
+        "text": "Sušilo za kosu"
+      },
+      {
+        "text": "Lijek za zubobolju"
+      },
+      {
+        "text": "Monitor"
+      },
+      {
+        "text": "Razbijena staklena čaša"
+      },
+      {
+        "text": "Otpalo lišće"
+      },
+      {
+        "text": "Poderane tenisice"
+      }
+    ],
+    "explanation": "U izvornom rješenju navedeni su pisač, istrošene baterije, sušilo za kosu i monitor.",
+    "adaptation": "Sačuvano svih devet izvornih mogućnosti i četiri točna odgovora iz zadatka 7.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 2,
+    "type": "multiple",
+    "correctAnswers": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "multiple",
+      "points": 2,
+      "correctSelection": 0.5,
+      "incorrectSelection": -0.5,
+      "minimum": null
+    },
+    "sourcePoints": 1
+  },
+  {
+    "id": "2019-skolsko-5-08",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 8,
+    "title": "Mape životinja",
+    "topic": "Sortiranje datoteka",
+    "question": "Marta obožava životinje. Često na internetu traži slike životinja i sprema ih u zasebne mape. Svaka mapa nosi naziv životinje čije su slike u njoj. Ako koristi sortiranje Naziv → Silazno, koji je redoslijed svih prikazanih mapa?",
+    "options": [
+      {
+        "text": "Zmija, Žirafa, Slon, Papiga, Pas, Mrav, Labud, Konj, Krava, Aligator"
+      },
+      {
+        "text": "Žirafa, Zmija, Slon, Papiga, Pas, Mrav, Labud, Krava, Konj, Aligator"
+      },
+      {
+        "text": "Žirafa, Zmija, Slon, Pas, Papiga, Mrav, Labud, Krava, Konj, Aligator"
+      },
+      {
+        "text": "Aligator, Konj, Krava, Labud, Mrav, Papiga, Pas, Slon, Zmija, Žirafa"
+      }
+    ],
+    "explanation": "Silazno sortiranje po nazivu ide od Ž prema A; u hrvatskoj abecedi Pas dolazi prije Papiga u silaznom poretku.",
+    "adaptation": "Izvorni zadatak 8., prilagođen odabiru cjelovitog redoslijeda.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 3,
+    "type": "single",
+    "correctAnswers": [
+      2
+    ],
+    "questionImages": [
+      "2019/skolsko/5/2019_skolsko_5_08_mape.png"
+    ],
+    "imageAlt": [
+      "Izvorni popis mapa nazvanih po životinjama."
+    ],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 3
+    },
+    "sourcePoints": 3
+  },
+  {
+    "id": "2019-skolsko-5-09",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 9,
+    "title": "Sortiranje",
+    "topic": "Veličine datoteka",
+    "question": "Pomogni Gogi odrediti redoslijed datoteka od najmanje do najveće prema veličinama prikazanima na slici.",
+    "options": [
+      {
+        "text": "Slika.pdf, Geometrija.docx, Ikone.png, Priručnik.pdf, Dabar2018.pptx, Dabar2018.docx, Dabar2018.pdf"
+      },
+      {
+        "text": "Slika.pdf, Ikone.png, Geometrija.docx, Priručnik.pdf, Dabar2018.pptx, Dabar2018.docx, Dabar2018.pdf"
+      },
+      {
+        "text": "Dabar2018.pdf, Dabar2018.docx, Dabar2018.pptx, Priručnik.pdf, Ikone.png, Geometrija.docx, Slika.pdf"
+      },
+      {
+        "text": "Slika.pdf, Geometrija.docx, Ikone.png, Dabar2018.pptx, Priručnik.pdf, Dabar2018.docx, Dabar2018.pdf"
+      }
+    ],
+    "explanation": "Uspoređujemo veličine iz slike: 14 KB < 98 KB < 171 KB < 1.731 KB < 4.455 KB < 7.445 KB < 35,65 MB. Redoslijed odgovara prvom ponuđenom nizu.",
+    "adaptation": "Izvorni zadatak 9., prilagođen ponuđenim redoslijedima.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 2,
+    "type": "single",
+    "correctAnswers": [
+      0
+    ],
+    "questionImages": [
+      "2019/skolsko/5/2019_skolsko_5_09_datoteke.png"
+    ],
+    "imageAlt": [
+      "Izvorni popis datoteka i njihovih veličina."
+    ],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 2
+    },
+    "sourcePoints": 2
+  },
+  {
+    "id": "2019-skolsko-5-10",
+    "year": 2019,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceCategory": "Digitalne kompetencije",
+    "sourceQuestion": 10,
+    "title": "Šifra",
+    "topic": "Građa računala",
+    "question": "Borna je marljiv učenik. Nakon puno uloženog rada u školi kvalificirao se na Državno natjecanje iz informatike. Majka mu je spakirala kovčeg sa stvarima i stavila šifru. No Borna je šifru zaboravio.\n\nMajka je pretpostavila da bi se to moglo dogoditi pa je šifru rekla i Borninoj učiteljici iz informatike.\n\nUčiteljica je Borni dala papirić s tri pitanja i rekla mu da šifru čine brojevi s točnim odgovorima na ova tri pitanja.\n\nI. Procesor je:\n    1. dio koji povezuje unutarnje i vanjske dijelove računala\n    2. središnja jedinica za obradu\n    3. radna memorija računala\n\nII. Operacijski sustav se instalira na:\n    1. ROM\n    2. RAM\n    3. tvrdi disk\n\nIII. Koliko je bajtova potrebno za prikaz jednog slova s tipkovnice?\n    1. 8 bajtova\n    2. 1 bajt\n    3. 4 bajta\n\nU polje za odgovor upiši brojeve koji su šifra za Bornin kofer (npr. 111).",
+    "options": [
+      {
+        "text": "232"
+      },
+      {
+        "text": "231"
+      },
+      {
+        "text": "223"
+      },
+      {
+        "text": "332"
+      }
+    ],
+    "explanation": "Procesor je središnja jedinica za obradu (2), operacijski sustav se instalira na disk (3), a prema zadatku za znak je potreban jedan bajt (2). Zato je šifra 232.",
+    "adaptation": "Izvorni zadatak ima upis šifre. U ovoj verziji šifra se bira među četiri ponuđene mogućnosti; izvorno nosi 1 bod.",
+    "sourcePdf": "pdf/2019_skolsko_5.pdf",
+    "sourceType": "adapted-from-official",
+    "points": 1,
+    "type": "single",
+    "correctAnswers": [
+      0
+    ],
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceNote": "Sadržaj iz natjecateljskog PDF-a; gdje je izvorni oblik interaktivan, prilagodba je označena.",
+    "scoring": {
+      "mode": "single",
+      "points": 1
+    },
+    "sourcePoints": 1
+  }
+]

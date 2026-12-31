@@ -1,5 +1,101 @@
-import {archiveView,setupArchive} from './modules/archive.js';import {assessmentView,setupAssessment} from './modules/assessment.js';
-const app=document.getElementById('app');const theme=document.getElementById('theme');document.body.classList.add('dark');theme.addEventListener('click',()=>document.body.classList.toggle('dark'));
-async function load(path){const r=await fetch(path);if(!r.ok)throw Error('Neuspjelo učitavanje '+path);return r.json()}
-const home=`<section class="hero"><h1>Dobrodošli u InfLiga</h1><p>Jedno mjesto za arhivu informatičkih natjecanja, interaktivno vježbanje i probne testove.</p><a class="button primary" href="#quiz">Kreni vježbati →</a></section><div class="grid"><article class="card"><h2>📚 Arhiva</h2><p>Pretraživanje zadataka po godini, razredu i razini.</p><a href="#archive">Otvori arhivu →</a></article><article class="card"><h2>🧠 Kvizovi</h2><p>Vježbaj uz povratnu informaciju nakon pitanja.</p><a href="#quiz">Pokreni kviz →</a></article><article class="card"><h2>🏆 Testovi</h2><p>Riješi cijeli probni test pa pregledaj rezultat i rješenja.</p><a href="#competition">Pokreni test →</a></article></div>`;
-async function route(){const name=location.hash.slice(1)||'home';try{if(name==='home'){app.innerHTML=home;return}if(name==='archive'){const items=await load('data/archive.json');app.innerHTML=archiveView(items);setupArchive(items);return}if(name==='quiz'||name==='competition'){const questions=await load('data/questions.json');const mode=name==='quiz'?'quiz':'competition';app.innerHTML=assessmentView(mode,questions);setupAssessment(mode,questions);return}location.hash='#home'}catch(e){app.textContent='Podaci se nisu učitali. Pokreni lokalni HTTP poslužitelj (upute u README.md).'}}window.addEventListener('hashchange',route);route();
+// Moduli se učitavaju tek kada korisnik otvori odgovarajuću stranicu.
+// Ako nedostaje datoteka testa, početna stranica i arhiva i dalje rade.
+
+const app = document.getElementById('app');
+const themeButton = document.getElementById('theme');
+
+// Tamna tema uključena je pri svakom otvaranju stranice.
+document.body.classList.add('dark');
+
+themeButton.addEventListener('click', () => {
+  document.body.classList.toggle('dark');
+});
+
+async function loadData(path) {
+  const response = await fetch(path);
+
+  if (!response.ok) {
+    throw new Error(`Neuspjelo učitavanje: ${path}`);
+  }
+
+  return response.json();
+}
+
+function homeView() {
+  return `
+    <section class="hero">
+      <h1>Dobrodošli u InfLigu</h1>
+      <p>
+        Pripremi se za natjecanja iz informatike uz arhivu zadataka,
+        interaktivne kvizove i probne natjecateljske testove.
+      </p>
+    </section>
+
+    <div class="grid">
+      <article class="card">
+        <h2>📚 Arhiva</h2>
+        <p>Pronađi zadatke s prethodnih natjecanja po godini, razredu i razini.</p>
+        <a href="#archive">Otvori arhivu →</a>
+      </article>
+
+      <article class="card">
+        <h2>🧠 Kvizovi</h2>
+        <p>Uvježbaj natjecateljske zadatke uz točne odgovore i objašnjenja.</p>
+        <a href="#quiz">Pokreni kviz →</a>
+      </article>
+
+      <article class="card">
+        <h2>🏆 Testovi</h2>
+        <p>Provjeri spremnost za natjecanje: riješi test pa pregledaj bodove i rješenja.</p>
+        <a href="#competition">Pokreni test →</a>
+      </article>
+    </div>
+  `;
+}
+
+async function route() {
+  const page = location.hash.slice(1) || 'home';
+
+  try {
+    if (page === 'home') {
+      app.innerHTML = homeView();
+      return;
+    }
+
+    if (page === 'archive') {
+      const { archiveView, setupArchive } = await import('./modules/archive.js');
+      const items = await loadData('data/archive.json');
+      app.innerHTML = archiveView(items);
+      setupArchive(items);
+      return;
+    }
+
+    if (page === 'competition') {
+      const { test2019View, setupTest2019 } = await import('./modules/test2019.js');
+      const questions = await loadData('data/2019_skolsko_5_questions.json');
+      app.innerHTML = test2019View();
+      setupTest2019(questions);
+      return;
+    }
+
+    if (page === 'quiz') {
+      const { assessmentView, setupAssessment } = await import('./modules/assessment.js');
+      const questions = await loadData('data/questions.json');
+      const mode = 'quiz';
+
+      app.innerHTML = assessmentView(mode, questions);
+      setupAssessment(mode, questions);
+      return;
+    }
+
+    location.hash = '#home';
+  } catch (error) {
+    console.error(error);
+    app.textContent = page === 'competition'
+      ? 'Test se nije mogao učitati. Provjeri jesu li test2019.js u js/modules/ i 2019_skolsko_5_questions.json u data/.'
+      : 'Stranica se nije mogla učitati. Provjeri datoteke i lokalni poslužitelj.';
+  }
+}
+
+window.addEventListener('hashchange', route);
+route();
