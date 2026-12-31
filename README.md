@@ -4,7 +4,7 @@ Modularna statička stranica bez baze i bez korisničkih računa. Arhiva je JSON
 
 ## Pokretanje
 
-Raspakiraj projekt, u njegovoj mapi pokreni `python3 -m http.server 8000` i otvori `http://localhost:8000`. Može i VS Code Live Server. Ne otvaraj `index.html` preko `file://`.
+https://tomislav258.github.io/inf_natjecanje
 
 ## Dodavanje PDF-ova
 
@@ -23,7 +23,6 @@ Raspakiraj projekt, u njegovoj mapi pokreni `python3 -m http.server 8000` i otvo
 - Za školsku razinu 2026. predviđena su dva izdanja: `2026_skolsko_5_prvi.pdf` i `2026_skolsko_5_ponovljeno.pdf` (isto za 6, 7, 8 i ss). To su samo mjesta u sučelju, a ne tvrdnja da oba službena dokumenta postoje.
 - Za ostale godine i razine ne dodaj oznaku izdanja.
 
-**Važno:** Nemoj stvarati prazne PDF-ove. Nedostajući dokumenti prikazuju se kao "Nije dodano". Provjeri da je svaki preuzeti dokument doista iz informatike i da odgovara godini, razini, razini natjecanja i izdanju. Izvor zadataka za provjeru: https://jakovcicek.from.hr/arhiva/informatika-osnove-informatike . Prije ponovnog objavljivanja provjeri dopuštenje za kopiranje; javna dostupnost nije automatska licencija.
 
 ## Kvizovi i testovi
 
