@@ -1,0 +1,515 @@
+[
+  {
+    "id": "2020-skolsko-5-01",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 1,
+    "title": "Tražilica vs. preglednik",
+    "topic": "Tražilica vs. preglednik",
+    "question": "Maja je dobila zadatak da usporedi različite tražilice s popisa koji joj je dao učitelj. Na popisu se uz tražilice nalaze i imena nekih preglednika.\n\nPomozi Maji da razvrsta tražilice i preglednike prije nego prione na svoj zadatak.",
+    "options": [
+      {
+        "text": "Bing"
+      },
+      {
+        "text": "Safari"
+      },
+      {
+        "text": "Safe Search Kids"
+      },
+      {
+        "text": "Chrome"
+      },
+      {
+        "text": "Google"
+      },
+      {
+        "text": "Edge"
+      },
+      {
+        "text": "Opera"
+      },
+      {
+        "text": "Yahoo"
+      },
+      {
+        "text": "Firefox"
+      }
+    ],
+    "correctAnswers": [],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "classification",
+    "explanation": "Tražilice su Bing, Safe Search Kids, Google i Yahoo. Preglednici su Safari, Chrome, Edge, Opera i Firefox.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "classification",
+      "points": 2
+    },
+    "answerGroups": {
+      "trazilica": [
+        0,
+        2,
+        4,
+        7
+      ],
+      "preglednik": [
+        1,
+        3,
+        5,
+        6,
+        8
+      ]
+    },
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-02",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 2,
+    "title": "AAI",
+    "topic": "AAI",
+    "question": "Učenici 5.c razreda marljivo i redovito sudjeluju u nastavi predmeta Informatika. Učitelj je predložio da svi učenici pristupe natjecanju u kategoriji Digitalne kompetencije. Uvjeren je da će većina učenika ostvariti dobar rezultat te će im to biti poticaj za daljnji rad. Kao i svi učenici u Republici Hrvatskoj i učenici 5.c razreda imaju svoj elektronički identitet koji je nužan za sudjelovanje u natjecanju.\n\nNa koja sve mjesta oni mogu kliknuti da bi se prijavili u sustav?",
+    "options": [
+      {
+        "text": "Logotip AAI@EduHr"
+      },
+      {
+        "text": "Zeleni gumb „Prijava s AAI@EduHr elektroničkim identitetom”"
+      },
+      {
+        "text": "Plavi gumb „Prijava sa školskim računom”"
+      },
+      {
+        "text": "Gumb „Prijava kao gost”"
+      }
+    ],
+    "correctAnswers": [
+      0,
+      1
+    ],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "multiple",
+    "explanation": "AAI@EduHr logotip i zeleni gumb za prijavu.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "multiple",
+      "points": 2
+    },
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_02_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 2."
+    ],
+    "sourceImageIsFullPrompt": false,
+    "adaptation": "Izvorno je potrebno označiti dva mjesta na slici. Četiri tekstualne mogućnosti služe interaktivnoj provjeri; posljednje dvije dodane su u InfLigi."
+  },
+  {
+    "id": "2020-skolsko-5-03",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 3,
+    "title": "EE otpad",
+    "topic": "EE otpad",
+    "question": "Tamara se brine o očuvanju svog zdravlja i zaštiti prirode. Željela bi pokrenuti akciju sakupljanja opasnog otpada u svojoj školi kako bi ga otpremili na posebno odlagalište.\n\nOd navedenih proizvoda izdvoji one koji NE spadaju u EE otpad i označi ih za „izbacivanje” iz kante.",
+    "options": [
+      {
+        "text": "Skener"
+      },
+      {
+        "text": "Automobilska guma"
+      },
+      {
+        "text": "Žvakaća guma"
+      },
+      {
+        "text": "Kuhalo za vodu"
+      },
+      {
+        "text": "Žarulja"
+      },
+      {
+        "text": "Poderana majica"
+      },
+      {
+        "text": "Novine"
+      },
+      {
+        "text": "Tablet"
+      },
+      {
+        "text": "Kora naranče"
+      }
+    ],
+    "correctAnswers": [
+      1,
+      2,
+      5,
+      6,
+      8
+    ],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "multiple",
+    "explanation": "Izbacuju se automobilska guma, žvakaća guma, poderana majica, novine i kora naranče.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "multiple",
+      "points": 2
+    },
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_03_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 3."
+    ],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-04",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 4,
+    "title": "Win 10",
+    "topic": "Win 10",
+    "question": "Marin želi objasniti svojoj mlađoj sestri kako koristiti operacijski sustav Windows 10. Pomozi mu da objasni navedene ikone iz izbornika Start.",
+    "options": [
+      {
+        "text": "Postavke"
+      },
+      {
+        "text": "Promjena korisničkog računa"
+      },
+      {
+        "text": "Pristup mapi Dokumenti"
+      },
+      {
+        "text": "Pristup mapi Slike"
+      },
+      {
+        "text": "Uključi/isključi"
+      }
+    ],
+    "correctAnswers": [],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "matching",
+    "explanation": "Redom odozgo: Postavke, korisnički račun, Dokumenti, Slike, Uključi/isključi.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "matching",
+      "points": 2
+    },
+    "answerOrder": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_04_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 4."
+    ],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-05",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 5,
+    "title": "Nonogram",
+    "topic": "Nonogram",
+    "question": "Ante nastoji prepoznati što je na slici koju je dobio u pikselima od zagonetne Mile. Brojevima iznad i lijevo određen je broj crnih polja u nizu. O kojem crtežu je riječ?\n\nUputa: na crna polja postavi broj 1, a na bijela polja broj 0.",
+    "options": [],
+    "correctAnswers": [],
+    "sourcePoints": 3,
+    "points": 3,
+    "type": "grid",
+    "explanation": "Rješenje mreže je 00100 / 01110 / 11111 / 11111 / 11111.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "grid",
+      "points": 3
+    },
+    "correctGrid": [
+      "00100",
+      "01110",
+      "11111",
+      "11111",
+      "11111"
+    ],
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_05_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 5."
+    ],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-06",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 6,
+    "title": "Poželjno ponašanje",
+    "topic": "Poželjno ponašanje",
+    "question": "Maja i Marin znaju koja su pravila lijepog ponašanja. O tome su razgovarali s učiteljicom u školi. Znaš li ti?\n\nZa svaku tvrdnju odaberi je li poželjno ili nepoželjno ponašanje.",
+    "options": [
+      {
+        "text": "Svaku poruku trebate poslati svim svojim prijateljima."
+      },
+      {
+        "text": "Izbjegavajte korištenje velikih tiskanih slova jer u virtualnoj komunikaciji ona podrazumijevaju da ste ljuti te da na nekoga podižete glas ili vičete."
+      },
+      {
+        "text": "Ako poruku pišete velikim slovima, biti ćemo sigurni da će ju svi moći pročitati."
+      },
+      {
+        "text": "Ne objavljujte fotografije ili informacije o drugim osobama na internetu prije nego što dobijete njihovo dopuštenje."
+      },
+      {
+        "text": "Ne prosljeđujte oglase, lančana pisma ili druge neprimjerene sadržaje."
+      },
+      {
+        "text": "Prema svojim prijateljima se možete odnositi kako želite. Pravi prijatelji sve opraštaju!"
+      },
+      {
+        "text": "Ne objavljujte svoje fotografije ili informacije o sebi koje ne biste voljeli vidjeti na zidu svoje škole."
+      },
+      {
+        "text": "Prilikom preuzimanja i objave sadržaja s interneta, uvijek navedite izvor i na taj način poštujte autorstvo drugih. Sigurno ne biste voljeli da netko uzme nešto vaše i koristi se time bez vašeg dopuštenja."
+      },
+      {
+        "text": "Ako naiđete na otvorene profile/račune drugih osoba, odjavite se i ne čitajte njihove privatne poruke. Sigurno ne biste voljeli da netko čita vaše privatne poruke."
+      },
+      {
+        "text": "Nemojte psovati i koristiti druge neprimjerene vulgarne izraze."
+      },
+      {
+        "text": "Slike koje same uslikate, neovisno tko je na njima, možemo dijeliti na svim društvenim mrežama bez dozvole svih koji se nalaze na slici."
+      }
+    ],
+    "correctAnswers": [],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "classification",
+    "explanation": "Poželjne su tvrdnje 2,4,5,7,8,9,10.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "classification",
+      "points": 2
+    },
+    "answerGroups": {
+      "pozeljno": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+      ],
+      "nepozeljno": [
+        0,
+        2,
+        5,
+        10
+      ]
+    },
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-07",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 7,
+    "title": "GB",
+    "topic": "GB",
+    "question": "Maks je s razredom išao na izlet u Vukovar. Učiteljica ga je zadužila da napravi videozapis sa slikama s izleta. Videozapis treba spremiti i odnijeti učiteljici.\n\nNa koje od ovih uređaja Maks može spremiti svoj videozapis ako je njegova veličina 32 GB?\n\nNapomena: za svaki netočan odgovor oduzima se 1 bod.",
+    "options": [
+      {
+        "text": "C"
+      },
+      {
+        "text": "D"
+      },
+      {
+        "text": "E"
+      },
+      {
+        "text": "F"
+      }
+    ],
+    "correctAnswers": [
+      0,
+      3
+    ],
+    "sourcePoints": 1,
+    "points": 1,
+    "type": "multiple",
+    "explanation": "C i F imaju dovoljno slobodnog prostora.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "multiple",
+      "points": 1,
+      "correctSelection": 0.5,
+      "incorrectSelection": -1
+    },
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_07_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 7."
+    ],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-08",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 8,
+    "title": "Sortiranje",
+    "topic": "Sortiranje",
+    "question": "Bojan je jučer proslavio svoj 11. rođendan. Na zabavu je došlo 8 prijatelja koje je sada odlučio iznenaditi. Razvrstat će slike sa zabave za svakog od prijatelja. Kreirat će mape koje će imati naziv sastavljen od njihova imena i jednog znaka, slučajno odabranog.\n\nKoje od sljedećih mapa Bojan neće moći kreirati jer sadrže nedozvoljeni znak za imenovanje mapa i datoteka?\n\nNapomena: za svaki netočan odgovor oduzima se 0,5 boda.",
+    "options": [
+      {
+        "text": "Ela:"
+      },
+      {
+        "text": "Frane!"
+      },
+      {
+        "text": "Ivan/"
+      },
+      {
+        "text": "Filip?"
+      },
+      {
+        "text": "Pero$"
+      },
+      {
+        "text": "Valentina%"
+      },
+      {
+        "text": "Darko)"
+      },
+      {
+        "text": "Natalija>"
+      }
+    ],
+    "correctAnswers": [
+      0,
+      2,
+      3,
+      7
+    ],
+    "sourcePoints": 3,
+    "points": 3,
+    "type": "multiple",
+    "explanation": "Nedopušteni su znakovi : / ? >.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "multiple",
+      "points": 3,
+      "correctSelection": 0.75,
+      "incorrectSelection": -0.5
+    },
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-09",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 9,
+    "title": "Križić kružić",
+    "topic": "Križić kružić",
+    "question": "Ana i Mia igraju igru križić-kružić. Najprije jedna piše oznaku u tablicu, a zatim druga i tako se izmjenjuju. Igru započinje Ana.\n\nNavedeni su potezi svake igračice redom kako ih je radila. Možeš li otkriti tko je pobijedio?\n\nANA:\n1. Pišem oznaku u gornji desni kut.\n2. Pišem oznaku u donji desni kut.\n3. Pišem oznaku u gornji lijevi kut.\n4. Pišem oznaku u sredinu gore.\n\nMIA:\n1. Pišem oznaku u donji lijevi kut.\n2. Pišem oznaku u sredinu.\n3. Pišem oznaku u sredinu desno.\n4. Pišem oznaku u sredinu lijevo.\n\nNapomena: kao odgovor upiši samo: Ana ili Mia.",
+    "options": [],
+    "correctAnswers": [],
+    "sourcePoints": 2,
+    "points": 2,
+    "type": "text",
+    "explanation": "Ana pobjeđuje.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "text",
+      "points": 2
+    },
+    "correctText": "Ana",
+    "questionImages": [],
+    "imageAlt": [],
+    "sourceImageIsFullPrompt": false
+  },
+  {
+    "id": "2020-skolsko-5-10",
+    "year": 2020,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 10,
+    "title": "(ne)sigurne web stranice",
+    "topic": "(ne)sigurne web stranice",
+    "question": "Tena je dobila poruku kojom joj čestitaju što je osvojila mobitel na nagradnoj igri Hrvatske pošte. Prije nego se prepustila oduševljenju ipak je proučila web mjesto na kojem je trebala ostaviti osobne podatke. Zaključila je da se ne treba radovati nikakvoj nagradi.\n\nIza kojeg linka se krije Hrvatska pošta?",
+    "options": [
+      {
+        "text": "https://www.posta.hr/"
+      },
+      {
+        "text": "http://www.hrvatskaposta.ru"
+      },
+      {
+        "text": "http://www.hrvatska/posta.hr"
+      }
+    ],
+    "correctAnswers": [
+      0
+    ],
+    "sourcePoints": 1,
+    "points": 1,
+    "type": "single",
+    "explanation": "Točna je adresa https://www.posta.hr/.",
+    "sourcePdf": "pdf/2020_skolsko_5.pdf",
+    "reviewStatus": "draft",
+    "scoring": {
+      "mode": "single",
+      "points": 1
+    },
+    "questionImages": [
+      "2020/skolsko/5/2020_skolsko_5_10_slika.png"
+    ],
+    "imageAlt": [
+      "Izvorna ilustracija zadatka 10."
+    ],
+    "sourceImageIsFullPrompt": false,
+    "adaptation": "Izvorno su ponuđene tri adrese. Zadržane su sve tri, bez izmišljanja četvrte."
+  }
+]

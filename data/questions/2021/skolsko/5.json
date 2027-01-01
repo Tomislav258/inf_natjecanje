@@ -1,0 +1,399 @@
+[
+  {
+    "id": "2021-SK-5-001",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 1,
+    "title": "Kviskoteka",
+    "question": "U jednoj od posljednjih Kviskoteka postavljeno je pitanje o tome koja je međunarodna oznaka za bijele oblake, a ponuđeni odgovori bili su: To, CC, BCC, From. Točan odgovor na ovo pitanje u Kviskoteci bio je CC (Cirokumulus (međunarodna kratica Cc) je bijeli oblak koji čine sitni odvojeni okruglasti elementi katkada poredani u nizove ili rebra, između kojih se vidi plavo nebo), a nas zanima koje značenje ima ta kratica kod sastavljanja i slanja e-mail poruka.",
+    "sourcePoints": 1,
+    "type": "single",
+    "options": [
+      "Central copy",
+      "Cool copy",
+      "Carbon copy",
+      "Control copy",
+      "Creative copy"
+    ],
+    "correctAnswers": [
+      2
+    ],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_01_ilustracija.png"
+    ],
+    "explanation": "Točan odgovor je „carbon copy”. CC označava kopiju poruke koja se šalje i drugim primateljima na znanje. BCC označava skrivenu kopiju.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft"
+  },
+  {
+    "id": "2021-SK-5-002",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 2,
+    "title": "Sklopovlje",
+    "question": "Učenici 5. razreda pripremali su zadatke za kviz. Tea je izradila zadatak u kojem treba prepoznati određeni kabel, njegov naziv i jedan uređaj koji se pomoću tog kabela može spojiti s računalom.\nRiješi zadatak koji je Tea pripremila. Na odgovarajuća mjesta u tablici postavi sliku, naziv kabela i uređaj koji se može spojiti s računalom pomoću tog kabela.",
+    "sourcePoints": 2,
+    "type": "fields",
+    "options": [],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_02_tablica.png"
+    ],
+    "explanation": "Mrežni kabel povezuje računalo s preklopnikom. HDMI kabel povezuje monitor, a USB kabel miša.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "fields": [
+      {
+        "label": "1. redak: naziv kabela",
+        "choices": [
+          "Mrežni kabel",
+          "HDMI kabel",
+          "USB kabel"
+        ],
+        "correct": "Mrežni kabel"
+      },
+      {
+        "label": "1. redak: uređaj",
+        "choices": [
+          "Preklopnik (switch)",
+          "Monitor",
+          "Miš"
+        ],
+        "correct": "Preklopnik (switch)"
+      },
+      {
+        "label": "2. redak: slika kabela",
+        "choices": [
+          "HDMI kabel",
+          "USB kabel"
+        ],
+        "correct": "HDMI kabel"
+      },
+      {
+        "label": "2. redak: uređaj",
+        "choices": [
+          "Preklopnik (switch)",
+          "Monitor",
+          "Miš"
+        ],
+        "correct": "Monitor"
+      },
+      {
+        "label": "3. redak: slika kabela",
+        "choices": [
+          "HDMI kabel",
+          "USB kabel"
+        ],
+        "correct": "USB kabel"
+      },
+      {
+        "label": "3. redak: naziv kabela",
+        "choices": [
+          "Mrežni kabel",
+          "HDMI kabel",
+          "USB kabel"
+        ],
+        "correct": "USB kabel"
+      }
+    ]
+  },
+  {
+    "id": "2021-SK-5-003",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 3,
+    "title": "Kuglice",
+    "question": "Ivana umjesto uobičajenih USB memorijskih štapića koristi memorijske kuglice u različitim bojama koje je tata nabavio za nju i brata. Različite boje označavaju i različite veličine memorije određenih kuglica.\nPomozi Ivani da poreda kuglice po veličini od najmanje do najveće. Ivanin tata kaže da u crvenu može stati 32 GB.",
+    "sourcePoints": 3,
+    "type": "order",
+    "options": [
+      "Ljubičasta",
+      "Crvena",
+      "Zelena",
+      "Plava"
+    ],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_03_vage.png"
+    ],
+    "explanation": "Iz vaganja proizlazi da je zelena teža od crvene, crvena od ljubičaste, a ljubičasta od plave. Redoslijed: plava, ljubičasta, crvena, zelena.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "correctOrder": [
+      "Plava",
+      "Ljubičasta",
+      "Crvena",
+      "Zelena"
+    ]
+  },
+  {
+    "id": "2021-SK-5-004",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 4,
+    "title": "Doodle",
+    "question": "Koja je tražilica poznata po tome da privremeno mijenja svoj logo kako bi obilježila važne događaje?",
+    "sourcePoints": 1,
+    "type": "single",
+    "options": [
+      "Chrome",
+      "Yahoo",
+      "Bing",
+      "Google",
+      "Qwant"
+    ],
+    "correctAnswers": [
+      3
+    ],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_04_doodle.png"
+    ],
+    "explanation": "Doodle logotipovi privremene su promjene Googleova logotipa kojima se obilježavaju važni događaji i godišnjice.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft"
+  },
+  {
+    "id": "2021-SK-5-005",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 5,
+    "title": "Palindrom",
+    "question": "Trebamo li vjerovati svakom članku? Neni se gornji članak učinio zanimljiv pa ga je pročitala djedu. No djed iako nije vičan čitanju vijesti s portala odmah je shvatio da taj portal ne prenosi potpuno točne informacije. Odnosno nije točno da je palindromski datum tek za stotinjak godina. Kao stari kvizoman pronašao je jedan palindromski datum baš u ovom polugodištu.\nPalindrom je riječ koja se čita jednako s obje strane. Na primjer: bob, kisik, rotor, 345543, ABBA, ...\nPravilo se osim na riječi može primijeniti i za datume. Koji datum je pronašao djed?\nUnesi datum u obliku dd.mm.gggg.\n(Pazi, palindrom je datum, ali u odgovoru unosiš i točke po kojima razlikujemo dan, mjesec i godinu i njih ne provjeravamo u palindromu).",
+    "sourcePoints": 3,
+    "type": "text",
+    "options": [],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_05_clanak.png"
+    ],
+    "explanation": "Zapis 12022021 jednak je s obje strane. Datum je 12.02.2021.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "correctText": "12.02.2021."
+  },
+  {
+    "id": "2021-SK-5-006",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 6,
+    "title": "Lozinka",
+    "question": "Poredaj lozinke od one koja je najmanje do one koja je najviše sigurna:",
+    "sourcePoints": 2,
+    "type": "order",
+    "options": [
+      "sanja",
+      "zovemsesanja",
+      "Zovem-se13Sanja",
+      "ZovemSeSanja13",
+      "ZovemSeSanja"
+    ],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_06_lozinka.png"
+    ],
+    "explanation": "Sigurnije lozinke sadrže dulje nizove i kombinacije velikih i malih slova, brojeva i posebnih znakova.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "correctOrder": [
+      "sanja",
+      "zovemsesanja",
+      "ZovemSeSanja",
+      "ZovemSeSanja13",
+      "Zovem-se13Sanja"
+    ]
+  },
+  {
+    "id": "2021-SK-5-007",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 7,
+    "title": "Pokazivač",
+    "question": "Domagoj je uočio da njegov pokazivač miša mijenja svoj izgled kad ga postavi na različite pozicije prozora programa.\nZnaš li što znače ikone koje su se pojavile na Domagojevom zaslonu?",
+    "sourcePoints": 2,
+    "type": "fields",
+    "options": [],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_07_pokazivaci.png"
+    ],
+    "explanation": "Pokazivač mijenja izgled ovisno o radnji: odabir, veza, promjena veličine, premještanje ili odabir teksta.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "fields": [
+      {
+        "label": "Ikona 1 (odozgo prema dolje)",
+        "choices": [
+          "Pokazivač",
+          "Odabir veze",
+          "Promijeni veličinu prozora dijagonalno",
+          "Premjesti",
+          "Odabir teksta"
+        ],
+        "correct": "Pokazivač"
+      },
+      {
+        "label": "Ikona 2 (odozgo prema dolje)",
+        "choices": [
+          "Pokazivač",
+          "Odabir veze",
+          "Promijeni veličinu prozora dijagonalno",
+          "Premjesti",
+          "Odabir teksta"
+        ],
+        "correct": "Odabir veze"
+      },
+      {
+        "label": "Ikona 3 (odozgo prema dolje)",
+        "choices": [
+          "Pokazivač",
+          "Odabir veze",
+          "Promijeni veličinu prozora dijagonalno",
+          "Premjesti",
+          "Odabir teksta"
+        ],
+        "correct": "Promijeni veličinu prozora dijagonalno"
+      },
+      {
+        "label": "Ikona 4 (odozgo prema dolje)",
+        "choices": [
+          "Pokazivač",
+          "Odabir veze",
+          "Promijeni veličinu prozora dijagonalno",
+          "Premjesti",
+          "Odabir teksta"
+        ],
+        "correct": "Premjesti"
+      },
+      {
+        "label": "Ikona 5 (odozgo prema dolje)",
+        "choices": [
+          "Pokazivač",
+          "Odabir veze",
+          "Promijeni veličinu prozora dijagonalno",
+          "Premjesti",
+          "Odabir teksta"
+        ],
+        "correct": "Odabir teksta"
+      }
+    ]
+  },
+  {
+    "id": "2021-SK-5-008",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 8,
+    "title": "Osnovno uređivanje slika",
+    "question": "Nika pregledava fotografije na računalu koje je prebacila s mobitela. Na nekim fotografijama želi alatom za prostoručno crtanje (olovkom) napisati svoje ime.\nU kojim programima (koji omogućuju pregledavanje i uređivanje slikovnih datoteka) to može učiniti ako na računalu ima instaliran sustav Windows 10?\nNapomena: za svaki se netočan odgovor oduzima 0,5 boda.",
+    "sourcePoints": 2,
+    "type": "multiple",
+    "options": [
+      "Bojanje",
+      "Upravljačka ploča",
+      "Blok za pisanje",
+      "Filmovi i TV",
+      "Eksplorer za datoteke",
+      "Fotografije",
+      "Bojanje 3D"
+    ],
+    "correctAnswers": [
+      0,
+      5,
+      6
+    ],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_08_bojanje.png"
+    ],
+    "explanation": "U programima Bojanje, Bojanje 3D i Fotografije moguće je otvoriti i urediti slikovnu datoteku primjenom alata za crtanje.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "scoring": {
+      "correctSelection": 0.5,
+      "incorrectSelection": -0.5
+    }
+  },
+  {
+    "id": "2021-SK-5-009",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 9,
+    "title": "Algoritam crtanja",
+    "question": "Koristeći 2D oblike u programu Bojanje 3D, Maja je nacrtala sljedeći crtež:\nKoji je pravilan redoslijed korištenja 2D oblika ako Janko želi nacrtati takav crtež?",
+    "sourcePoints": 2,
+    "type": "order",
+    "options": [
+      "trokut",
+      "krug",
+      "kvadrat",
+      "kvadrat",
+      "kvadrat"
+    ],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_09_crtez.png"
+    ],
+    "explanation": "Novi objekti prekrivaju već nacrtane oblike. Redoslijed: kvadrat, kvadrat, krug, kvadrat, trokut.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "correctOrder": [
+      "kvadrat",
+      "kvadrat",
+      "krug",
+      "kvadrat",
+      "trokut"
+    ]
+  },
+  {
+    "id": "2021-SK-5-010",
+    "year": 2021,
+    "level": "skolsko",
+    "grade": "5",
+    "sourceQuestion": 10,
+    "title": "Alati za slike",
+    "question": "Mateo i Laura istražuju mogućnosti alata za oblikovanje slike u programima PowerPoint i Word. Mateo je pripremio u programu PowerPoint u sustavu Office 365 slajd sa sljedećim rasporedom objekata:\nLaura je zatim na slajdu napravila određene izmjene u programu PowerPoint 2016.:\nZnaš li koje je naredbe Laura primijenila na oblak i narančastog leptira?\nNa slici označi markerom OBLAK naredbu koju je Laura primijenila na oblak kako bi ga smjestila u prikazani redoslijed.\nMarkerom LEPTIR označi naredbu koju je primijenila na narančastog leptira.",
+    "sourcePoints": 2,
+    "type": "fields",
+    "options": [],
+    "correctAnswers": [],
+    "questionImages": [
+      "2021/skolsko/5/2021_skolsko_5_10_prije.png",
+      "2021/skolsko/5/2021_skolsko_5_10_poslije.png",
+      "2021/skolsko/5/2021_skolsko_5_10_naredbe.png"
+    ],
+    "explanation": "Za oblak se koristi Premjesti iza, a za narančastog leptira Rotiraj → Zrcali vodoravno.",
+    "sourcePdf": "2021_skolsko_5.pdf",
+    "status": "draft",
+    "fields": [
+      {
+        "label": "OBLAK",
+        "choices": [
+          "Premjesti ispred",
+          "Premjesti iza",
+          "Poravnaj",
+          "Rotiraj",
+          "Zrcali vodoravno"
+        ],
+        "correct": "Premjesti iza"
+      },
+      {
+        "label": "LEPTIR",
+        "choices": [
+          "Premjesti ispred",
+          "Premjesti iza",
+          "Poravnaj",
+          "Rotiraj",
+          "Zrcali vodoravno"
+        ],
+        "correct": "Zrcali vodoravno"
+      }
+    ]
+  }
+]

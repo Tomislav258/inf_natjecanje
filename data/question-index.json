@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "collections": [
+    { "year": 2019, "level": "skolsko", "grade": "5", "file": "data/2019_skolsko_5_questions.json", "reviewed": true },
+    { "year": 2020, "level": "skolsko", "grade": "5", "file": "data/questions/2020/skolsko/5.json", "reviewed": true },
+    { "year": 2021, "level": "skolsko", "grade": "5", "file": "data/questions/2021/skolsko/5.json", "reviewed": true }
+  ]
+}

@@ -69,18 +69,6 @@ body.dark .hero { background: linear-gradient(115deg, #293d58, #315d8e); }
   padding: 24px;
   box-shadow: 0 7px 22px #111b3b0b;
 }
-a.card {
-  display: block;
-  color: var(--ink);
-}
-a.card:hover {
-  border-color: var(--accent);
-}
-.card-action {
-  display: inline-block;
-  margin-top: 14px;
-  color: var(--accent);
-}
 body.dark .card, body.dark .panel { box-shadow: none; }
 .card h2 { margin-top: 0; }
 h1, h2 { line-height: 1.2; }
@@ -366,8 +354,115 @@ body.dark .edition-switch button.active { background: #366db8; color: white; }
 }
 .test-explanation p { margin-bottom: 0; }
 
+/* ==========================================
+   InfLiga: ljepši izgled generatora testova
+   ========================================== */
+
+.infoliga-generator-form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    width: 100%;
+    max-width: 720px;
+}
+
+/* Svaki odabir ima svoj red */
+.infoliga-generator-form > label {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    font-weight: 600;
+}
+
+/* Padajući izbornici i broj pitanja */
+.infoliga-generator-form select,
+.infoliga-generator-form input[type="number"] {
+    display: block;
+    width: 100%;
+    max-width: 360px;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #526579;
+    border-radius: 10px;
+    background: #253444;
+    color: #ffffff;
+    font-size: 15px;
+}
+
+/* Grupe: razine i godine */
+.infoliga-generator-form fieldset {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 18px;
+    border: 1px solid #526579;
+    border-radius: 12px;
+}
+
+.infoliga-generator-form legend {
+    padding: 0 8px;
+    font-weight: 700;
+}
+
+/* Odabiri unutar grupa */
+.infoliga-generator-form fieldset label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin: 8px 18px 8px 0;
+    cursor: pointer;
+}
+
+/* Glavni gumb */
+.infoliga-generator-form button[type="submit"] {
+    display: block;
+    align-self: flex-start;
+    width: auto;
+    min-width: 210px;
+    padding: 14px 24px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 10px;
+    background: #1976d2;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.infoliga-generator-form button[type="submit"]:hover {
+    background: #2589ee;
+}
+
+/* Prilagodba mobitelima */
+@media (max-width: 600px) {
+    .infoliga-generator-form {
+        gap: 18px;
+    }
+
+    .infoliga-generator-form select,
+    .infoliga-generator-form input[type="number"] {
+        max-width: 100%;
+    }
+
+    .infoliga-generator-form button[type="submit"] {
+        width: 100%;
+    }
+}
+
 /* Izvorni simboli i pregledne višeredne upute */
 .test-question-text { white-space: pre-wrap; line-height: 1.75; overflow-wrap: anywhere; }
 .test-symbol { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; margin: 12px 0; padding: 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; color: #252525; }
 .test-symbol img { display: block; width: auto; max-width: 90px; max-height: 95px; }
 .test-symbol figcaption { font-size: .85rem; text-align: center; }
+
+/* InfLiga 2020: kompaktni odgovori i interaktivni nonogram */
+.infoliga-choice-grid { display: grid; gap: 10px; }
+.infoliga-choice-grid.compact { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.infoliga-choice-grid .test-choice { min-width: 0; }
+.infoliga-nonogram { display: grid; grid-template-columns: repeat(5, 46px); gap: 4px; margin: 18px 0; }
+.infoliga-nonogram button { height: 46px; padding: 0; border-radius: 4px; background: #fff; color: #111; }
+.infoliga-nonogram button.filled { background: #111; color: #fff; border-color: #999; }
+@media (max-width: 500px) { .infoliga-choice-grid.compact { grid-template-columns: 1fr; } }
