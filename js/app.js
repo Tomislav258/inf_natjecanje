@@ -22,7 +22,7 @@ function testsMenu() {
       <p><a href="#test2019">Školsko 2019. · 5. razred →</a></p>
       <p><a href="#test2020">Školsko 2020. · 5. razred →</a></p>
       <p><a href="#test2021">Školsko 2021. · 5. razred →</a></p></article>
-    <article class="card"><h2>🎲 Vlastiti test</h2><p>Odaberi razred, više razina, godine i 10 do 30 pitanja.</p>
+    <article class="card"><h2>🎲 Vlastiti test</h2><p>Odaberi razred, više razina, godine i od 10 do 30 pitanja.</p>
       <a href="#generator">Generiraj vlastiti test →</a></article>
   </div>`;
 }
